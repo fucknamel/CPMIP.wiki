@@ -122,14 +122,15 @@ contracterPhone
 success
 ```html
 {
-    "status": 0
+    "status": 0,
+    "msg": "注册成功"
 }
-
 ```
 fail
 ```html
 {
-    "status": 1
+    "status": 1,
+    "msg": "注册失败"
 }
 ```
 ---
