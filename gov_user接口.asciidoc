@@ -37,3 +37,83 @@ fail
 }
 ```
 ---
+# 登出
+http://www.cpmip.cn/gov_user/logout.do  
+**/gov_user/logout.do**  
+> request:POST
+```html
+无参数
+```
+> response
+
+success
+```html
+{
+    "status": 0
+}
+
+```
+fail
+```html
+{
+    "status": 1
+}
+```
+---
+# 检查参数合法性
+http://www.cpmip.cn/gov_user/check_valid.do  
+**/gov_user/check_valid.do**  
+> request:POST
+```html
+str
+type: jobId
+```
+> response
+
+success
+```html
+{
+    "status": 0,
+    "msg": "校验成功"
+}
+
+```
+fail
+```html
+{
+    "status": 1,
+    "msg": "jobId已存在"
+}
+
+```
+---
+# 注册
+http://www.cpmip.cn/gov_user/register.do  
+**/gov_user/register.do**  
+> request:POST
+```html
+department
+jobId
+name
+phone
+dept
+post
+password
+```
+> response
+
+success
+```html
+{
+    "status": 0,
+    "msg": "注册成功"
+}
+```
+fail
+```html
+{
+    "status": 1,
+    "msg": "注册失败"
+}
+```
+---
