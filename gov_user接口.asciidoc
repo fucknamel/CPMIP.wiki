@@ -1,1 +1,39 @@
-是
+# 登陆
+http://www.cpmip.cn/gov_user/login.do  
+**/gov_user/login.do**  
+> request:POST
+```html
+jobId
+password
+```
+> response
+
+success
+```html
+{
+    "status": 0,
+    "msg": "登录成功",
+    "data": {
+        "id": 1,
+        "department": 0,
+        "jobId": "Q00001",
+        "name": "李钟硕",
+        "phone": "13098764899",
+        "dept": "质量监督管理",
+        "post": "主任",
+        "password": "",
+        "question": null,
+        "answer": null,
+        "createTime": null,
+        "updateTime": null
+    }
+}
+```
+fail
+```html
+{
+    "status": 1,
+    "msg": "密码错误"
+}
+```
+---
