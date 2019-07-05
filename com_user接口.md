@@ -25,12 +25,10 @@ success
         "street": "第一街道",
         "detailed": "5号",
         "orgcode": "995106041234567890",
-        "busilicense": "995106041234567890",
         "legaler": "姜涩琪",
         "legalerPhone": "15903567893",
         "contracter": "金艺琳",
         "contracterPhone": "13786950854",
-        "orgcodeTime": 1561616625000,
         "question": null,
         "answer": null,
         "createTime": 1561612616000,
@@ -75,7 +73,7 @@ http://www.cpmip.cn/com_user/check_valid.do
 > request:POST
 ```html
 str
-type: name/orgcode/busilicense
+type: name/orgcode
 ```
 > response
 
@@ -111,7 +109,6 @@ district
 street
 detailed
 orgcode
-busilicense
 legaler
 legalerPhone
 contracter
