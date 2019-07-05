@@ -15,7 +15,6 @@ success
     "msg": "登录成功",
     "data": {
         "id": 1,
-        "department": 0,
         "jobId": "Q00001",
         "name": "李钟硕",
         "phone": "13098764899",
@@ -24,8 +23,8 @@ success
         "password": "",
         "question": null,
         "answer": null,
-        "createTime": null,
-        "updateTime": null
+        "createTime": 1562218176000,
+        "updateTime": 1562218176000
     }
 }
 ```
@@ -95,7 +94,6 @@ http://www.cpmip.cn/gov_user/register.do
 **/gov_user/register.do**  
 > request:POST
 ```html
-department
 jobId
 name
 phone
