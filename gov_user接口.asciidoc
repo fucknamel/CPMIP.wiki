@@ -2,10 +2,12 @@
 http://www.cpmip.cn/gov_user/login.do  
 **/gov_user/login.do**  
 > request:POST
+
 ```html
 jobId
 password
 ```
+
 > response
 
 success
@@ -40,10 +42,13 @@ fail
 # 登出
 http://www.cpmip.cn/gov_user/logout.do  
 **/gov_user/logout.do**  
+
 > request:POST
+
 ```html
 无参数
 ```
+
 > response
 
 success
@@ -64,11 +69,14 @@ fail
 # 检查参数合法性
 http://www.cpmip.cn/gov_user/check_valid.do  
 **/gov_user/check_valid.do**  
+
 > request:POST
+
 ```html
 str
 type: jobId
 ```
+
 > response
 
 success
@@ -92,7 +100,9 @@ fail
 # 注册
 http://www.cpmip.cn/gov_user/register.do  
 **/gov_user/register.do**  
+
 > request:POST
+
 ```html
 jobId
 name
@@ -101,6 +111,7 @@ dept
 post
 password
 ```
+
 > response
 
 success
