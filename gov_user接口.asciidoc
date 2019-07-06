@@ -128,3 +128,38 @@ fail
 ```
 
 ---
+# 获取用户信息
+
+http://www.cpmip.cn/com_user/get_user_info.do  
+
+**/com_user/get_user_info.do**  
+
+> request:POST
+
+```html
+无参数
+```
+
+> response
+
+success
+```html
+{
+    "status": 0,
+    "data": {
+        "id": 1,
+        "name": "红丝绒建筑工程有限公司",
+        "role": 0
+    }
+}
+
+```
+fail
+```html
+{
+    "status": 1,
+    "msg": "用户未登录，无法获取当前用户信息"
+}
+```
+
+---
