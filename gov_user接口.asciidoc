@@ -20,16 +20,8 @@ success
     "msg": "登录成功",
     "data": {
         "id": 1,
-        "jobId": "Q00001",
         "name": "李钟硕",
-        "phone": "13098764899",
-        "dept": "2",
-        "post": "主任",
-        "password": "",
-        "question": null,
-        "answer": null,
-        "createTime": 1562218176000,
-        "updateTime": 1562218176000
+        "role": 2
     }
 }
 ```
