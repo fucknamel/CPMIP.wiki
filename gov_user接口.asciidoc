@@ -1,5 +1,6 @@
 # 登陆
 http://www.cpmip.cn/gov_user/login.do  
+
 **/gov_user/login.do**  
 > request:POST
 
@@ -20,7 +21,7 @@ success
         "jobId": "Q00001",
         "name": "李钟硕",
         "phone": "13098764899",
-        "dept": "质量监督管理",
+        "dept": "2",
         "post": "主任",
         "password": "",
         "question": null,
@@ -41,6 +42,7 @@ fail
 ---
 # 登出
 http://www.cpmip.cn/gov_user/logout.do  
+
 **/gov_user/logout.do**  
 
 > request:POST
@@ -68,6 +70,7 @@ fail
 ---
 # 检查参数合法性
 http://www.cpmip.cn/gov_user/check_valid.do  
+
 **/gov_user/check_valid.do**  
 
 > request:POST
@@ -99,6 +102,7 @@ fail
 ---
 # 注册
 http://www.cpmip.cn/gov_user/register.do  
+
 **/gov_user/register.do**  
 
 > request:POST
