@@ -15,24 +15,8 @@ success
     "msg": "登录成功",
     "data": {
         "id": 1,
-        "company": 0,
-        "ecotype": "有限公司",
         "name": "红丝绒建筑工程有限公司",
-        "password": "",
-        "province": "四川省",
-        "city": "成都",
-        "district": "武侯区",
-        "street": "第一街道",
-        "detailed": "5号",
-        "orgcode": "995106041234567890",
-        "legaler": "姜涩琪",
-        "legalerPhone": "15903567893",
-        "contracter": "金艺琳",
-        "contracterPhone": "13786950854",
-        "question": null,
-        "answer": null,
-        "createTime": 1561612616000,
-        "updateTime": 1561612616000
+        "role": 0
     }
 }
 ```
