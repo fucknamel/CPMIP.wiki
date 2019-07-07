@@ -96,3 +96,65 @@ fail
 
 ```
 ---
+#  查询（可以按照时间查询）
+http://www.cpmip.cn/aqsg/get_time_list.do  
+**/aqsg/get_time_list.do**  
+> request:POST  
+(每项都可以没有)
+```html
+beginTime (格式：yyyy-MM-dd HH:mm:ss 例子：2019-06-27 11:09:15)
+endTime (同上，这两个时间参数都有且符合逻辑时才会按照时间范围查询，若没有或只有一个参数都不会按照时间范围查询，而是返回数据库中全部list)
+pageNum (第几页，不传参数则默认值为1，即默认第一页)
+pageSize (每页多少条消息，不传参数默认为10，即每页10条消息)
+orderBy report_time_asc/report_time_desc (前者为按照report时间升序，后者降序，没有则不对结果排序)
+```
+> response
+
+success
+```html
+{
+    "status": 0,
+    "data": {
+        "pageNum": 1,
+        "pageSize": 10,
+        "size": 1,
+        "orderBy": null,
+        "startRow": 1,
+        "endRow": 1,
+        "total": 1,
+        "pages": 1,
+        "list": [
+            {
+                "id": 1,
+                "construname": "太阳公元小区项目建设",
+                "construction": "艾德尔建筑公司",
+                "build": "GFriend建筑公司",
+                "position": "南京市鼓楼区徐州路",
+                "reportTime": "2019-06-27 13:40:04"
+            }
+        ],
+        "firstPage": 1,
+        "prePage": 0,
+        "nextPage": 0,
+        "lastPage": 1,
+        "isFirstPage": true,
+        "isLastPage": true,
+        "hasPreviousPage": false,
+        "hasNextPage": false,
+        "navigatePages": 8,
+        "navigatepageNums": [
+            1
+        ]
+    }
+}
+
+```
+fail
+```html
+{
+    "status": 1,
+    "msg": "时间范围错误"
+}
+
+```
+---
