@@ -134,7 +134,7 @@ success
                 "position": "南京市鼓楼区建设路",
                 "build": "朝阳建筑公司",
                 "construction": "龙腾建设公司",
-                "reportTime": 1561514825000
+                "reportTime": "2019-06-26 10:07:05"
             },
             {
                 "id": 4,
@@ -142,7 +142,7 @@ success
                 "position": "南京市鼓楼区建设路",
                 "build": "朝阳建筑公司",
                 "construction": "龙腾建设公司",
-                "reportTime": 1564106825000
+                "reportTime": "2019-07-26 10:07:05"
             }
         ],
         "firstPage": 1,
