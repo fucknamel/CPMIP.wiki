@@ -12,3 +12,4 @@
 * [final接口](https://github.com/fucknamel/CPMIP/wiki/final%E6%8E%A5%E5%8F%A3)
 * [news接口](https://github.com/fucknamel/CPMIP/wiki/news%E6%8E%A5%E5%8F%A3)
 * [report接口](https://github.com/fucknamel/CPMIP/wiki/report%E6%8E%A5%E5%8F%A3)
+* [comp接口](https://github.com/fucknamel/CPMIP/wiki/comp%E6%8E%A5%E5%8F%A3)
