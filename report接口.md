@@ -114,3 +114,57 @@ fail
 
 ```
 ---
+#  查询
+http://www.cpmip.cn/report/get_list.do  
+**/report/get_list.do**  
+> request:POST  
+(每项都可以没有)
+```html
+pageNum (第几页，不传参数则默认值为1，即默认第一页)
+pageSize (每页多少条消息，不传参数默认为10，即每页10条消息)
+```
+> response
+
+success
+```html
+{
+    "status": 0,
+    "data": {
+        "pageNum": 1,
+        "pageSize": 10,
+        "size": 1,
+        "orderBy": null,
+        "startRow": 1,
+        "endRow": 1,
+        "total": 1,
+        "pages": 1,
+        "list": [
+            {
+                "id": 1,
+                "construname": "玫瑰公馆建设工程项目",
+                "position": "南京市鼓楼区建设路",
+                "buildname": "TVSQ建筑有限公司",
+                "construction": "芒果建筑公司"
+            }
+        ],
+        "firstPage": 1,
+        "prePage": 0,
+        "nextPage": 0,
+        "lastPage": 1,
+        "isFirstPage": true,
+        "isLastPage": true,
+        "hasPreviousPage": false,
+        "hasNextPage": false,
+        "navigatePages": 8,
+        "navigatepageNums": [
+            1
+        ]
+    }
+}
+
+```
+fail
+```html
+无
+```
+---
