@@ -1,5 +1,5 @@
 # 添加
-http://www.cpmip.cn/agsq/add.do  
+http://www.cpmip.cn/aqsg/add.do  
 **/aqsg/add.do**  
 > request:POST
 ```html
