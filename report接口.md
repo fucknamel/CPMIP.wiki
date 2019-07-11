@@ -168,3 +168,52 @@ fail
 无
 ```
 ---
+#  获取详细信息
+http://www.cpmip.cn/report/get_detail.do  
+**/report/get_detail.do**  
+> request:POST  
+```html
+reportId
+```
+> response
+
+success
+```html
+{
+    "status": 0,
+    "data": {
+        "id": 1,
+        "construname": "玫瑰公馆建设工程项目",
+        "position": "南京市鼓楼区建设路",
+        "money": 1000,
+        "area": "5000",
+        "reportTime": "2017-03-01 08:14:10",
+        "buildname": "TVSQ建筑有限公司",
+        "builder": "金在中",
+        "builderPhone": "15903457869",
+        "construction": "芒果建筑公司",
+        "constructioner": "达州人柏翔",
+        "constructionerPhone": "13978069857",
+        "qsadname": "南京市鼓楼区质量监督管理部门",
+        "qsader": "宋茜",
+        "qsaderPhone": "18703690079",
+        "standard1": "较好执行。",
+        "standard2": "较好执行。",
+        "standard3": "较好执行。"
+    }
+}
+
+```
+fail
+```html
+{
+    "status": 1,
+    "msg": "新闻不存在或参数错误"
+}
+{
+    "status": 2,
+    "msg": "ILLEGAL_ARGUMENT"
+}
+
+```
+---
