@@ -88,3 +88,56 @@ fail
 
 ```
 ---
+#  查询
+http://www.cpmip.cn/news/get_list.do  
+**/news/get_list.do**  
+> request:POST  
+(每项都可以没有)
+```html
+pageNum (第几页，不传参数则默认值为1，即默认第一页)
+pageSize (每页多少条消息，不传参数默认为10，即每页10条消息)
+```
+> response
+
+success
+```html
+{
+    "status": 0,
+    "data": {
+        "pageNum": 1,
+        "pageSize": 10,
+        "size": 1,
+        "orderBy": null,
+        "startRow": 1,
+        "endRow": 1,
+        "total": 1,
+        "pages": 1,
+        "list": [
+            {
+                "id": 1,
+                "title": "京津冀建立工程建设标准互认机制",
+                "operator": "江西人",
+                "publishTime": "2019-07-08 13:13:12"
+            }
+        ],
+        "firstPage": 1,
+        "prePage": 0,
+        "nextPage": 0,
+        "lastPage": 1,
+        "isFirstPage": true,
+        "isLastPage": true,
+        "hasPreviousPage": false,
+        "hasNextPage": false,
+        "navigatePages": 8,
+        "navigatepageNums": [
+            1
+        ]
+    }
+}
+
+```
+fail
+```html
+无
+```
+---
