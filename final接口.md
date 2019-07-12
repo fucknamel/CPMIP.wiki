@@ -110,3 +110,57 @@ fail
 
 ```
 ---
+#  查询
+http://www.cpmip.cn/final/get_list.do  
+**/final/get_list.do**  
+> request:POST  
+(每项都可以没有)
+```html
+pageNum (第几页，不传参数则默认值为1，即默认第一页)
+pageSize (每页多少条消息，不传参数默认为10，即每页10条消息)
+```
+> response
+
+success
+```html
+{
+    "status": 0,
+    "data": {
+        "pageNum": 1,
+        "pageSize": 10,
+        "size": 1,
+        "orderBy": null,
+        "startRow": 1,
+        "endRow": 1,
+        "total": 1,
+        "pages": 1,
+        "list": [
+            {
+                "id": 1,
+                "construname": "雨剑楼盘",
+                "position": "深圳市南山区中山大道63号",
+                "startTime": "2017-07-01 09:00:00",
+                "finalTime": "2019-06-27 15:21:39"
+            }
+        ],
+        "firstPage": 1,
+        "prePage": 0,
+        "nextPage": 0,
+        "lastPage": 1,
+        "isFirstPage": true,
+        "isLastPage": true,
+        "hasPreviousPage": false,
+        "hasNextPage": false,
+        "navigatePages": 8,
+        "navigatepageNums": [
+            1
+        ]
+    }
+}
+
+```
+fail
+```html
+无
+```
+---
